@@ -1,4 +1,4 @@
-# CyberStart by Success
+# CyberHub by Success
 
 A responsive, static cybersecurity learning hub built with HTML, CSS and vanilla JavaScript.
 
