@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102c2a">
-<meta name="description" content="A colourful, beginner-friendly cybersecurity learning hub by Success Chidiebere. Explore free courses, hands-on labs, tools and learning paths.">
-<title>CyberHub by Success — Learn. Practise. Protect.</title>
+<meta name="description" content="A beginner-friendly cybersecurity learning hub. Build your foundations, explore cybersecurity fields, and find free and paid courses, certifications and hands-on practice.">
+<title>CyberHub by Success — Your Cybersecurity Learning Guide</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
 :root{--ink:#142e2b;--muted:#657774;--cream:#fbf8ef;--paper:#fffdf8;--green:#b8ef75;--green2:#dff7b9;--coral:#ff806d;--yellow:#ffd66e;--blue:#9bd8ed;--lilac:#c9b9f4;--line:#e8e8dc;--shadow:0 18px 55px rgba(20,46,43,.09)}
@@ -24,13 +24,41 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-art{height:330px}.hero h1{max-width:600px}.category-grid{grid-template-columns:repeat(2,1fr)}.resource-grid{grid-template-columns:repeat(2,1fr)}.paths{grid-template-columns:1fr}.challenge{grid-template-columns:1fr}.nav{gap:14px}.stats{margin-top:0}}
 @media(max-width:600px){.wrap{width:min(100% - 28px,1160px)}.topbar{height:66px}.nav{display:none;position:absolute;top:64px;left:14px;right:14px;background:white;border:1px solid var(--line);border-radius:18px;padding:18px;z-index:20;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.nav.open{display:flex}.nav-cta{display:none}.menu{display:block}.hero{padding:28px 0 40px}.hero-grid{gap:24px}.hero h1{font-size:48px;letter-spacing:-2.8px}.hero p{font-size:14px}.hero-art{height:290px;border-radius:25px}.shield{width:145px;height:165px}.tag-a{top:128px}.tag-b{bottom:38px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{min-width:0;padding:14px}.stat b{font-size:16px}.stat:last-child{grid-column:1/-1}.section{padding:48px 0}.section-head{display:block}.section-sub{margin-top:12px}.category-grid{gap:9px}.category{min-height:160px;padding:15px;border-radius:18px}.category h3{font-size:16px;margin-top:18px}.category p{font-size:10px}.resource-grid{grid-template-columns:1fr}.resource{min-height:190px}.search{width:100%}.challenge{padding:23px;border-radius:22px}.answers{grid-template-columns:1fr}.about{display:block;padding:23px}.socials{margin-top:18px}.foot{display:block}.foot-links{margin-top:14px;flex-wrap:wrap}}
 .field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}.field-card summary{list-style:none;cursor:pointer;padding:20px;display:grid;grid-template-columns:44px 1fr auto;gap:13px;align-items:center}.field-card summary::-webkit-details-marker{display:none}.field-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:#e3f3d6}.field-card:nth-child(4n+2) .field-icon{background:#ffe2dc}.field-card:nth-child(4n+3) .field-icon{background:#dceef5}.field-card:nth-child(4n) .field-icon{background:#e9e1fb}.field-card summary strong{display:block;font:700 16px "Space Grotesk";margin-bottom:4px}.field-card summary small{display:block;color:var(--muted);font-size:11px;line-height:1.5}.field-toggle{font-size:20px;color:#5d9d4a;transition:transform .2s}.field-card[open] .field-toggle{transform:rotate(45deg)}.field-content{border-top:1px solid var(--line);padding:18px 20px 20px}.field-content h4{font:700 12px "Space Grotesk";margin:0 0 8px}.field-content p{font-size:12px;line-height:1.65;color:var(--muted);margin:0 0 16px}.field-content ul{padding-left:18px;margin:0 0 17px;color:#536561;font-size:11px;line-height:1.8}.field-links{display:flex;flex-wrap:wrap;gap:8px}.field-links a{background:#eef6e5;color:#315d42;padding:9px 11px;border-radius:999px;font-size:10px;font-weight:800}.field-links a:hover{background:var(--green)}.foundation-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.foundation-card{background:white;border:1px solid var(--line);border-radius:20px;padding:22px}.foundation-card .path-num{font:700 34px "Space Grotesk";color:#b5d69a}.foundation-card h3{font:700 17px "Space Grotesk";margin:8px 0}.foundation-card p{font-size:12px;line-height:1.65;color:var(--muted);margin:0}.foundation-callout{margin-top:16px;padding:17px 19px;background:#e5f1d9;border-radius:16px;font-size:12px;line-height:1.65;color:#536b5c}@media(max-width:850px){.foundation-grid{grid-template-columns:1fr}.field-grid{grid-template-columns:1fr}}
+
+/* Guided learning and newsletter additions */
+.foundation-roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:20px}
+.foundation-resource{background:#f1f6e9;border:1px solid #dce8d2;border-radius:16px;padding:17px}
+.foundation-resource b{display:block;font:700 14px "Space Grotesk";margin-bottom:6px}
+.foundation-resource p{font-size:11px;line-height:1.55;color:var(--muted);margin:0 0 12px}
+.foundation-resource a{font-size:11px;font-weight:800;color:#477e3d}
+.learning-note{margin:18px 0 0;padding:17px 19px;border-radius:16px;background:#f2eee1;color:#5e6d65;font-size:12px;line-height:1.65}
+.paid-section{background:#f7f0e8}
+.paid-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.paid-card{background:#fffdf8;border:1px solid #eadfd1;border-radius:20px;padding:20px;display:flex;flex-direction:column;min-height:235px}
+.paid-card .paid-tag{display:inline-flex;align-self:flex-start;border-radius:999px;padding:6px 10px;background:#fff0d1;color:#795b20;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.6px}
+.paid-card h3{font:700 17px "Space Grotesk";margin:15px 0 7px}
+.paid-card p{font-size:11px;line-height:1.65;color:var(--muted);margin:0 0 14px}
+.paid-card .who{font-size:10px;color:#6f7d77;margin-bottom:14px}
+.paid-card a{margin-top:auto;font-size:11px;font-weight:800;color:#477e3d}
+.newsletter-backdrop{position:fixed;inset:0;background:rgba(13,34,31,.58);z-index:1000;display:none;align-items:center;justify-content:center;padding:18px}
+.newsletter-backdrop.show{display:flex}
+.newsletter-modal{width:min(440px,100%);background:#fffdf8;border-radius:25px;padding:29px;position:relative;box-shadow:0 25px 90px #071b1866}
+.newsletter-close{position:absolute;right:15px;top:13px;border:0;background:#f0f2e9;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer;color:var(--ink)}
+.newsletter-icon{width:48px;height:48px;background:#e3f3d6;border-radius:15px;display:grid;place-items:center;font-size:23px}
+.newsletter-modal h2{font:700 27px/1.1 "Space Grotesk";letter-spacing:-1px;margin:17px 0 10px}
+.newsletter-modal p{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 19px}
+.newsletter-modal .btn{width:100%;background:var(--ink)}
+.newsletter-modal .privacy-note{font-size:10px;color:#84918a;margin-top:12px;text-align:center}
+@media(max-width:850px){.foundation-roadmap,.paid-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.foundation-roadmap,.paid-grid{grid-template-columns:1fr}.newsletter-modal{padding:25px}}
+
 </style>
 </head>
 <body>
 <header class="wrap topbar">
   <a class="brand" href="#"><span class="brand-mark">⌁</span><span>CyberHub <small>BY SUCCESS</small></span></a>
-  <nav class="nav" id="nav"><a href="#start">Start here</a><a href="#foundations">Foundations</a><a href="#fields">Explore fields</a><a href="#learn">Resources</a><a href="#about">About</a></nav>
-  <a class="nav-cta" href="#learn">Explore the hub ↗</a>
+  <nav class="nav" id="nav"><a href="#start">Start here</a><a href="#foundations">Foundations</a><a href="#fields">Explore fields</a><a href="#free-learning">Free learning</a><a href="#paid-learning">Paid courses</a><a href="#about">About</a></nav>
+  <a class="nav-cta" href="#foundations">Start learning ↗</a>
   <button class="menu" id="menu" aria-label="Open menu">☰</button>
 </header>
 <main>
@@ -62,7 +90,13 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
   <article class="foundation-card"><div class="path-num">02</div><h3>Understand how technology works</h3><p>Build basic knowledge of computers, operating systems, networking, IP addresses, the internet, websites and how information moves between devices.</p></article>
   <article class="foundation-card"><div class="path-num">03</div><h3>Learn how security is applied</h3><p>Explore passwords and authentication, access control, updates, backups, encryption, safe behaviour, risk and how organisations respond to incidents.</p></article>
  </div>
- <div class="foundation-callout"><strong>Where should a beginner start?</strong> Begin with an introductory cybersecurity course, then learn networking and basic operating systems. You do not need to master everything before exploring a field. The foundation gives you context; you will deepen your knowledge as you go.</div>
+ <div class="foundation-callout"><strong>Everyone starts here — before choosing a specialisation.</strong> These shared foundations help you understand the language, systems and basic security ideas used across cybersecurity. You do not need to become an expert in every topic before choosing a path.</div>
+ <div class="foundation-roadmap">
+  <article class="foundation-resource"><b>1. Introduction to cybersecurity</b><p>Understand what cybersecurity is, common threats, vulnerabilities, basic protection and the different career areas.</p><a href="https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US" target="_blank" rel="noopener">Cisco Introduction to Cybersecurity · Free ↗</a></article>
+  <article class="foundation-resource"><b>2. Networking and computer basics</b><p>Learn how devices communicate, what IP addresses and protocols do, and how operating systems and the internet work.</p><a href="https://www.netacad.com/courses/networking-basics?courseLang=en-US" target="_blank" rel="noopener">Cisco Networking Basics · Free ↗</a></article>
+  <article class="foundation-resource"><b>3. Everyday security principles</b><p>Understand authentication, access control, updates, backups, encryption, risk, safe practices and incident reporting.</p><a href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener">CISA Secure Our World · Free ↗</a></article>
+ </div>
+ <p class="free-note">Suggested order: take the introduction first, build basic networking and computer knowledge alongside it, then explore the field that interests you. Some specialist courses have additional prerequisites.</p>
 </section>
 <section class="section wrap" id="fields">
  <div class="section-head"><div><div class="kicker">Find the area that interests you</div><h2>Explore cybersecurity fields.</h2></div><p class="section-sub">Cybersecurity is not one job. Open a field to understand what it involves, what to learn and where to begin.</p></div>
@@ -80,11 +114,22 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
 </section>
 <section class="section learn-section" id="learn">
  <div class="wrap">
-  <div class="section-head"><div><div class="kicker">Your learning library</div><h2>Find a resource. Make a move.</h2></div><p class="section-sub">Browse courses, videos, tools and practical labs. Start with a field above if you are not sure which resources you need yet.</p></div>
+  <div class="section-head"><div><div class="kicker" id="free-learning">Free learning library</div><h2>Start learning without paying.</h2></div><p class="section-sub">Explore free courses, videos and hands-on practice. Some platforms also offer paid upgrades, so check the label and provider details before enrolling.</p></div>
   <input class="search" id="search" type="search" placeholder="Search courses, labs, tools..." aria-label="Search resources">
-  <div class="filters" id="filters"><button class="filter active" data-filter="All">All resources</button><button class="filter" data-filter="Course">Courses</button><button class="filter" data-filter="Hands-on lab">Hands-on labs</button><button class="filter" data-filter="YouTube">YouTube</button><button class="filter" data-filter="Tool">Tools</button></div>
+  <div class="filters" id="filters"><button class="filter active" data-filter="All">All free resources</button><button class="filter" data-filter="Course">Courses</button><button class="filter" data-filter="Hands-on lab">Hands-on labs</button><button class="filter" data-filter="YouTube">YouTube</button><button class="filter" data-filter="Tool">Tools</button></div>
   <div class="resource-grid" id="resources"></div>
   <p class="free-note">A note about certificates: a free course does not always include a free certificate. Check each provider's current terms, exam fees and eligibility before enrolling. Some platforms offer both free and paid content.</p>
+ </div>
+</section>
+<section class="section paid-section" id="paid-learning">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">When you're ready to invest</div><h2>Professional courses & certifications.</h2></div><p class="section-sub">These options can provide structured training or an industry credential. They are separate from the free resources above and may involve subscriptions, training fees or exam fees.</p></div>
+  <div class="paid-grid">
+   <article class="paid-card"><span class="paid-tag">Paid · Professional certificate</span><h3>Google Cybersecurity Professional Certificate</h3><p>A beginner-friendly, structured programme covering security foundations, risk, networks, Linux, SQL, Python, threat detection and incident response. Hosted on Coursera.</p><div class="who">Good for: learners who want a guided, broad introduction and practical exercises.</div><a href="https://grow.google/intl/ssa-en/google-career-certificates/cybersecurity/" target="_blank" rel="noopener">View Google programme and local pricing ↗</a></article>
+   <article class="paid-card"><span class="paid-tag">Paid · Industry certification exam</span><h3>CompTIA Security+</h3><p>A widely recognised, vendor-neutral cybersecurity certification covering threats, security architecture, operations, risk and incident response. Preparation training and the certification exam may be charged separately.</p><div class="who">Good for: learners with foundational IT and networking knowledge who are ready for a broad security certification.</div><a href="https://www.comptia.org/certifications/security" target="_blank" rel="noopener">View Security+ requirements and exam details ↗</a></article>
+   <article class="paid-card"><span class="paid-tag">Paid · Certification exam</span><h3>Microsoft Security, Compliance & Identity Fundamentals (SC-900)</h3><p>An entry-level Microsoft certification covering security, compliance and identity concepts across Microsoft services. Microsoft Learn study materials are free; the exam has a fee.</p><div class="who">Good for: beginners interested in Microsoft security, identity and cloud concepts.</div><a href="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" target="_blank" rel="noopener">View SC-900 certification and exam details ↗</a></article>
+  </div>
+  <div class="learning-note"><strong>Before you pay:</strong> Check the current price in your country, the course or exam prerequisites, what the fee includes, renewal requirements and whether you are buying training, an exam voucher or both. Prices and availability can change. Financial aid or scholarships may be available for some programmes.</div>
  </div>
 </section>
 <section class="section wrap" id="challenge">
@@ -125,6 +170,30 @@ document.querySelectorAll('.answer').forEach(b=>b.addEventListener('click',()=>{
 document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
 document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
 render();
+
+// Newsletter invitation: delayed, dismissible and shown only once per browser session.
+(function(){
+ const backdrop=document.getElementById('newsletterBackdrop');
+ const close=document.getElementById('newsletterClose');
+ if(!backdrop||!close)return;
+ const hide=()=>{backdrop.classList.remove('show');try{sessionStorage.setItem('cyberhubNewsletterDismissed','1')}catch(e){}};
+ close.addEventListener('click',hide);
+ backdrop.addEventListener('click',e=>{if(e.target===backdrop)hide()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&backdrop.classList.contains('show'))hide()});
+ let already=false;try{already=sessionStorage.getItem('cyberhubNewsletterDismissed')==='1'}catch(e){}
+ if(!already)setTimeout(()=>backdrop.classList.add('show'),12000);
+})();
+
 </script>
+<div class="newsletter-backdrop" id="newsletterBackdrop" role="dialog" aria-modal="true" aria-labelledby="newsletterTitle">
+ <div class="newsletter-modal">
+  <button class="newsletter-close" id="newsletterClose" aria-label="Close newsletter popup">×</button>
+  <div class="newsletter-icon">✉️</div>
+  <h2 id="newsletterTitle">Make your digital life a little safer.</h2>
+  <p>Get practical cybersecurity lessons, scam breakdowns and digital safety updates in <strong>Digital Life with Success</strong> — delivered through the newsletter.</p>
+  <a class="btn" href="https://successchidiebere.substack.com/subscribe" target="_blank" rel="noopener" id="newsletterSubscribe">Subscribe to the newsletter ↗</a>
+  <div class="privacy-note">You'll subscribe on Substack. CyberHub doesn't collect or store your email address.</div>
+ </div>
+</div>
 </body>
 </html>
