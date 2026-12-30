@@ -66,12 +66,31 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
 .extra-section{background:#f7f4e9}
 @media(max-width:600px){.video-grid,.framework-grid{grid-template-columns:1fr}}
 
+
+/* Beginner roadmap with local progress tracking */
+.roadmap-section{background:#f7f4e9}
+.roadmap-intro{max-width:760px;color:var(--muted);font-size:12px;line-height:1.7}
+.roadmap-progress{margin:22px 0 18px;padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:18px}
+.roadmap-progress-top{display:flex;justify-content:space-between;gap:12px;font-size:12px;font-weight:800;margin-bottom:10px}
+.progress-track{height:9px;border-radius:20px;background:#e9e5d9;overflow:hidden}
+.progress-fill{height:100%;width:0;background:#78966a;border-radius:20px;transition:width .2s}
+.roadmap-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.roadmap-step{padding:20px;background:var(--paper);border:1px solid var(--line);border-radius:18px}
+.roadmap-step h3{font:700 17px "Space Grotesk";margin:7px 0}
+.roadmap-step p,.roadmap-step li{font-size:11px;line-height:1.65;color:var(--muted)}
+.roadmap-step ul{padding-left:18px;margin:9px 0}
+.roadmap-check{display:flex;align-items:flex-start;gap:9px;margin-top:12px;font-size:11px;font-weight:700;line-height:1.5}
+.roadmap-check input{accent-color:#638657;width:16px;height:16px;flex:0 0 auto;margin-top:1px}
+.roadmap-step .stage-tag{font-size:10px;font-weight:800;color:#5e7953;letter-spacing:.04em;text-transform:uppercase}
+.roadmap-note{font-size:11px;line-height:1.7;color:var(--muted);margin-top:16px}
+@media(max-width:650px){.roadmap-list{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
 <header class="wrap topbar">
   <a class="brand" href="#"><span class="brand-mark">⌁</span><span>CyberHub <small>BY SUCCESS</small></span></a>
-  <nav class="nav" id="nav"><a href="#start">Start here</a><a href="#foundations">Foundations</a><a href="#fields">Explore fields</a><a href="#free-learning">Free learning</a><a href="#video-lessons">Video lessons</a><a href="#frameworks">Frameworks</a><a href="#paid-learning">Paid courses</a><a href="#about">About</a></nav>
+  <nav class="nav" id="nav"><a href="#start">Start here</a><a href="#foundations">Foundations</a><a href="#beginner-roadmap">Beginner roadmap</a><a href="#fields">Explore fields</a><a href="#free-learning">Free learning</a><a href="#video-lessons">Video lessons</a><a href="#frameworks">Frameworks</a><a href="#paid-learning">Paid courses</a><a href="#about">About</a></nav>
   <a class="nav-cta" href="#foundations">Start learning ↗</a>
   <button class="menu" id="menu" aria-label="Open menu">☰</button>
 </header>
@@ -112,6 +131,22 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
  </div>
  <p class="free-note">Suggested order: take the introduction first, build basic networking and computer knowledge alongside it, then explore the field that interests you. Some specialist courses have additional prerequisites.</p>
 </section>
+
+<section class="section wrap roadmap-section" id="beginner-roadmap">
+ <div class="section-head"><div><div class="kicker">Your guided starting point</div><h2>The beginner roadmap.</h2></div><p class="section-sub">Not sure what to learn first? Follow these stages in order. You can tick each stage as you complete it. Your progress is saved only in this browser.</p></div>
+ <p class="roadmap-intro">You do not need to learn every cybersecurity topic at once, buy a certification or install lots of tools before you begin. Build the basics, practise a little, then choose the area that interests you.</p>
+ <div class="roadmap-progress"><div class="roadmap-progress-top"><span>Your learning progress</span><span id="roadmapCount">0 of 6 stages completed</span></div><div class="progress-track"><div class="progress-fill" id="roadmapFill"></div></div></div>
+ <div class="roadmap-list">
+  <article class="roadmap-step"><div class="stage-tag">Stage 01 · Start here</div><h3>Understand what cybersecurity is.</h3><p>Get familiar with the purpose of cybersecurity and the problems it helps solve.</p><ul><li>What cybersecurity means</li><li>Common threats, attackers and vulnerabilities</li><li>Confidentiality, integrity and availability</li></ul><p><b>Start with:</b> Cisco Introduction to Cybersecurity or IBM SkillsBuild Exploring Cybersecurity.</p><a href="#free-learning">Find beginner courses ↗</a><label class="roadmap-check"><input type="checkbox" data-roadmap="1"> I've completed this stage.</label></article>
+  <article class="roadmap-step"><div class="stage-tag">Stage 02 · Build your IT foundation</div><h3>Understand computers, operating systems and networks.</h3><p>Cybersecurity makes more sense when you understand the technology being protected.</p><ul><li>Computer hardware and operating system basics</li><li>Networking, IP addresses, DNS, ports and protocols</li><li>How the internet, websites, routers and switches work</li></ul><p><b>Start with:</b> Cisco Networking Basics. Use the Linux and networking video lessons as extra support.</p><a href="#video-lessons">Explore video lessons ↗</a> · <a href="#free-learning">Find courses ↗</a><label class="roadmap-check"><input type="checkbox" data-roadmap="2"> I've completed this stage.</label></article>
+  <article class="roadmap-step"><div class="stage-tag">Stage 03 · Learn security essentials</div><h3>Learn how systems and information are protected.</h3><p>Understand the everyday controls used to reduce security risks.</p><ul><li>Passwords, multifactor authentication and access control</li><li>Updates, backups, encryption and secure configurations</li><li>Phishing, social engineering and incident reporting</li></ul><p><b>Start with:</b> CISA Secure Our World and the introductory lessons in your chosen course.</p><a href="#frameworks">Explore trusted guidance ↗</a><label class="roadmap-check"><input type="checkbox" data-roadmap="3"> I've completed this stage.</label></article>
+  <article class="roadmap-step"><div class="stage-tag">Stage 04 · Practise the basics</div><h3>Turn what you've learned into practical skills.</h3><p>Start small. You do not need an advanced lab to begin practising.</p><ul><li>Try basic Linux commands with guided lessons</li><li>Build a simple network in Cisco Packet Tracer</li><li>Try beginner-friendly guided cybersecurity challenges</li></ul><p><b>Try:</b> OverTheWire Bandit, picoCTF or beginner rooms on TryHackMe.</p><a href="#free-learning">Explore hands-on practice ↗</a><label class="roadmap-check"><input type="checkbox" data-roadmap="4"> I've completed this stage.</label></article>
+  <article class="roadmap-step"><div class="stage-tag">Stage 05 · Explore specialisations</div><h3>Choose an area you want to understand more deeply.</h3><p>You do not have to choose your lifelong career now. Explore a few areas and notice what interests you.</p><ul><li>Network security and ethical hacking</li><li>Security operations and incident response</li><li>Cloud, application security and digital forensics</li><li>Governance, risk, compliance and human risk management</li></ul><p><b>Next:</b> Open a field guide and follow its suggested learning order.</p><a href="#fields">Explore cybersecurity fields ↗</a><label class="roadmap-check"><input type="checkbox" data-roadmap="5"> I've explored the fields and chosen a direction to investigate.</label></article>
+  <article class="roadmap-step"><div class="stage-tag">Stage 06 · Build evidence of learning</div><h3>Work on small projects and keep learning.</h3><p>Show what you understand, not just the courses you have watched.</p><ul><li>Write short notes explaining a concept</li><li>Document a lab you completed in an authorised environment</li><li>Create a small project or case study and explain what you learned</li><li>Review entry-level roles and the skills they request</li></ul><p><b>Remember:</b> You can explore certifications after you understand the area and its requirements.</p><a href="#paid-learning">Explore professional courses & certifications ↗</a><label class="roadmap-check"><input type="checkbox" data-roadmap="6"> I've completed a small project or documented practical learning.</label></article>
+ </div>
+ <p class="roadmap-note"><b>About virtual machines:</b> You do not need to install one immediately. Some practical courses will guide you through setting up a virtual machine when it becomes necessary. Follow the course instructions and use a device that meets its requirements.</p>
+</section>
+
 <section class="section wrap" id="fields">
  <div class="section-head"><div><div class="kicker">Find the area that interests you</div><h2>Explore cybersecurity fields.</h2></div><p class="section-sub">Cybersecurity is not one job. Open a field to understand what it involves, what to learn and where to begin.</p></div>
  <div class="field-grid">
@@ -130,8 +165,10 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
 <section class="section wrap extra-section" id="video-lessons">
  <div class="section-head"><div><div class="kicker">Learn beyond the courses</div><h2>Extra lessons & video tutorials.</h2></div><p class="section-sub">Use these videos to strengthen important IT skills alongside your main cybersecurity course. You do not need to learn everything at once.</p></div>
  <div class="video-grid">
-  <article class="video-card"><span class="pill">YouTube · Beginner</span><h3>Introduction to Linux — Full Course</h3><p>A beginner-friendly introduction to Linux, including its basics, desktop environment, command line, files, processes and networking. Useful because Linux appears in many cybersecurity learning paths.</p><a href="https://www.youtube.com/watch?v=sWbUDq4S6Y8" target="_blank" rel="noopener">Watch free Linux course ↗</a></article>
-  <article class="video-card"><span class="pill">YouTube · Beginner</span><h3>Linux Operating System — Crash Course</h3><p>A shorter route into Linux, covering installation, the terminal, files and directories, system information and basic networking. The lesson also introduces using Linux in a virtual machine.</p><a href="https://www.youtube.com/watch?v=ROjZy1WbCIA" target="_blank" rel="noopener">Watch Linux crash course ↗</a></article>
+  <article class="video-card"><span class="pill">YouTube · Beginner</span><h3>Ubuntu Complete Beginners Guide — Learn Linux TV</h3><p>A practical introduction to Ubuntu, including installation, getting started with the desktop and installing software. A good optional lesson when you are ready to explore Linux.</p><a href="https://www.youtube.com/watch?v=D4WyNjt_hbQ" target="_blank" rel="noopener">Watch beginner Linux guide ↗</a></article>
+  <article class="video-card"><span class="pill">YouTube · Beginner</span><h3>Linux command line lessons — Learn Linux TV</h3><p>A structured set of free lessons for learning terminal basics, navigating files and folders, using commands and building confidence with Linux.</p><a href="https://www.learnlinux.tv/learn-the-command-line/" target="_blank" rel="noopener">Explore Linux command line lessons ↗</a></article>
+  <article class="video-card"><span class="pill">YouTube · Cisco networking</span><h3>Jeremy's IT Lab — Free CCNA course</h3><p>A complete, free CCNA 200-301 course with lessons, quizzes, flashcards and Packet Tracer practice. Great for learners who want a structured Cisco networking course.</p><a href="https://www.youtube.com/watch?v=H8W9oMNSuwo" target="_blank" rel="noopener">Start Jeremy's CCNA course ↗</a></article>
+  <article class="video-card"><span class="pill">YouTube · Cisco networking</span><h3>David Bombal — Free practical CCNA course</h3><p>A practical CCNA course with demonstrations and networking concepts, including Cisco devices and Packet Tracer. Another strong option for building networking foundations.</p><a href="https://www.youtube.com/watch?v=tj3yCZWOWYc" target="_blank" rel="noopener">Start David Bombal's CCNA course ↗</a></article>
  </div>
  <p class="free-note">Tip: Start with one video and practise the basics as you go. You can return to longer or more advanced lessons when a course requires them.</p>
 </section>
@@ -201,6 +238,23 @@ document.querySelectorAll('.answer').forEach(b=>b.addEventListener('click',()=>{
 document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
 document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
 render();
+
+// Beginner roadmap progress is stored locally in this browser only.
+(function(){
+ const checks=[...document.querySelectorAll('[data-roadmap]')];
+ const count=document.getElementById('roadmapCount');
+ const fill=document.getElementById('roadmapFill');
+ if(!checks.length||!count||!fill)return;
+ const key='cyberhubRoadmapProgressV1';
+ let saved={};try{saved=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+ checks.forEach(c=>{c.checked=!!saved[c.dataset.roadmap];c.addEventListener('change',()=>{
+  saved[c.dataset.roadmap]=c.checked;
+  try{localStorage.setItem(key,JSON.stringify(saved))}catch(e){}
+  update();
+ })});
+ function update(){const done=checks.filter(c=>c.checked).length;count.textContent=done+' of '+checks.length+' stages completed';fill.style.width=(done/checks.length*100)+'%'}
+ update();
+})();
 
 // Newsletter invitation: delayed, dismissible and shown only once per browser session.
 (function(){
