@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "CyberHub by Success",
+  "short_name": "CyberHub",
+  "description": "A beginner-friendly cybersecurity learning hub.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbf8ef",
+  "theme_color": "#142e2b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
