@@ -105,8 +105,6 @@ const data=[
 {n:"John Hammond",c:"YouTube",e:"🎥",col:"#e3f3d6",d:"Practical cybersecurity videos, malware analysis, CTFs and security research.",u:"https://www.youtube.com/@JohnHammond010"},
 {n:"NetworkChuck",c:"YouTube",e:"📡",col:"#e9e1fb",d:"Approachable videos on networking, Linux, cloud and cybersecurity fundamentals.",u:"https://www.youtube.com/@NetworkChuck"},
 {n:"Have I Been Pwned",c:"Tool",e:"🔐",col:"#dceef5",d:"Check whether an email address appears in known data breaches. Use only an address you control.",u:"https://haveibeenpwned.com/"},
-{n:"VirusTotal",c:"Tool",e:"🧬",col:"#e3f3d6",d:"Inspect suspicious files, URLs and domains using multiple security scanners. Respect privacy before uploading files.",u:"https://www.virustotal.com/"},
-{n:"CyberChef",c:"Tool",e:"🍳",col:"#fff0d1",d:"A browser-based toolkit for encoding, decoding, parsing and transforming data.",u:"https://gchq.github.io/CyberChef/"}
 ];
 const grid=document.getElementById('resources'),search=document.getElementById('search');let filter='All';
 function render(){const q=search.value.toLowerCase();const items=data.filter(x=>(filter==='All'||x.c===filter)&&(x.n+' '+x.c+' '+x.d).toLowerCase().includes(q));grid.innerHTML=items.map(x=>`<article class="resource"><div class="resource-top"><div class="resource-icon" style="background:${x.col}">${x.e}</div><span class="pill">${x.c}</span></div><h3>${x.n}</h3><p>${x.d}</p><div class="resource-foot"><span>Explore resource</span><a href="${x.u}" target="_blank" rel="noopener">Open ↗</a></div></article>`).join('')||'<p>No resources match that search. Try another word.</p>'}
