@@ -52,6 +52,7 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
 .newsletter-modal p{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 19px}
 .newsletter-modal .btn{width:100%;background:var(--ink)}
 .newsletter-modal .privacy-note{font-size:10px;color:#84918a;margin-top:12px;text-align:center}
+.connect-modal .socials{display:grid;grid-template-columns:1fr;gap:9px;margin-top:18px}.connect-modal .socials a{display:block;text-align:center;padding:13px 16px;border:1px solid #e2e9dc;color:#29443b;font-size:12px}.connect-modal .socials a:first-child{background:#e5f1d9;border-color:#d4e5c8}.connect-modal .connect-note{font-size:11px;color:#78877f;text-align:center;margin:14px 0 0}
 @media(max-width:850px){.foundation-roadmap,.paid-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.foundation-roadmap,.paid-grid{grid-template-columns:1fr}.newsletter-modal{padding:25px}}
 
@@ -374,7 +375,7 @@ render();
  const backdrop=document.getElementById('newsletterBackdrop');
  const close=document.getElementById('newsletterClose');
  if(!backdrop||!close)return;
- const hide=()=>{backdrop.classList.remove('show');try{sessionStorage.setItem('cyberhubNewsletterDismissed','1')}catch(e){}};
+ const hide=()=>{backdrop.classList.remove('show');try{sessionStorage.setItem('cyberhubNewsletterDismissed','1')}catch(e){}document.dispatchEvent(new Event('cyberhub:newsletter-closed'))};
  close.addEventListener('click',hide);
  backdrop.addEventListener('click',e=>{if(e.target===backdrop)hide()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&backdrop.classList.contains('show'))hide()});
@@ -382,6 +383,24 @@ render();
  if(!already)setTimeout(()=>backdrop.classList.add('show'),12000);
 })();
 
+</script>
+<script>
+// A separate, dismissible invitation to connect, shown after the newsletter popup is closed.
+(function(){
+ const backdrop=document.getElementById('connectBackdrop');
+ const close=document.getElementById('connectClose');
+ if(!backdrop||!close)return;
+ const hide=()=>{backdrop.classList.remove('show');try{sessionStorage.setItem('cyberhubConnectDismissed','1')}catch(e){}};
+ close.addEventListener('click',hide);
+ backdrop.addEventListener('click',e=>{if(e.target===backdrop)hide()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&backdrop.classList.contains('show'))hide()});
+ let dismissed=false,newsletterDismissed=false;
+ try{dismissed=sessionStorage.getItem('cyberhubConnectDismissed')==='1';newsletterDismissed=sessionStorage.getItem('cyberhubNewsletterDismissed')==='1'}catch(e){}
+ if(dismissed)return;
+ const show=()=>setTimeout(()=>{if(!dismissed)backdrop.classList.add('show')},1800);
+ if(newsletterDismissed)show();
+ else document.addEventListener('cyberhub:newsletter-closed',show,{once:true});
+})();
 </script>
 <div class="newsletter-backdrop" id="newsletterBackdrop" role="dialog" aria-modal="true" aria-labelledby="newsletterTitle">
  <div class="newsletter-modal">
@@ -391,6 +410,20 @@ render();
   <p>Get practical cybersecurity lessons, scam breakdowns and digital safety updates in <strong>Digital Life with Success</strong>, delivered through the newsletter.</p>
   <a class="btn" href="https://successchidiebere.substack.com/subscribe" target="_blank" rel="noopener" id="newsletterSubscribe">Subscribe to the newsletter ↗</a>
   <div class="privacy-note">You'll subscribe on Substack. CyberHub doesn't collect or store your email address.</div>
+ </div>
+</div>
+<div class="newsletter-backdrop" id="connectBackdrop" role="dialog" aria-modal="true" aria-labelledby="connectTitle">
+ <div class="newsletter-modal connect-modal">
+  <button class="newsletter-close" id="connectClose" aria-label="Close connect popup">×</button>
+  <div class="newsletter-icon">🤝</div>
+  <h2 id="connectTitle">Let's connect!</h2>
+  <p>I'd love to connect with you, share what I'm learning and working on, and keep the conversation going. Find me on these platforms.</p>
+  <div class="socials">
+   <a href="https://www.linkedin.com/in/success-chidiebere-3795b22b4?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener">Connect with me on LinkedIn ↗</a>
+   <a href="https://x.com/thesuccesshq_" target="_blank" rel="noopener">Follow me on X ↗</a>
+   <a href="https://successchidiebere.substack.com/subscribe" target="_blank" rel="noopener">Read Digital Life with Success ↗</a>
+  </div>
+  <p class="connect-note">Thanks for being part of the CyberHub community.</p>
  </div>
 </div>
 <script>
