@@ -52,12 +52,26 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
 @media(max-width:850px){.foundation-roadmap,.paid-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.foundation-roadmap,.paid-grid{grid-template-columns:1fr}.newsletter-modal{padding:25px}}
 
+
+/* Clear learning stages and extra learning resources */
+.resource-group{margin-top:28px}
+.resource-group h3{font:700 20px "Space Grotesk";margin:0 0 6px}
+.resource-group>p{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 14px;max-width:720px}
+.resource-meta{font-size:10px;font-weight:800;color:#57734c;margin:-5px 0 9px}
+.video-grid,.framework-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.video-card,.framework-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px}
+.video-card h3,.framework-card h3{font:700 17px "Space Grotesk";margin:10px 0 7px}
+.video-card p,.framework-card p{font-size:11px;line-height:1.65;color:var(--muted);margin:0 0 12px}
+.video-card a,.framework-card a{font-size:11px;font-weight:800;color:#477e3d}
+.extra-section{background:#f7f4e9}
+@media(max-width:600px){.video-grid,.framework-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
 <header class="wrap topbar">
   <a class="brand" href="#"><span class="brand-mark">⌁</span><span>CyberHub <small>BY SUCCESS</small></span></a>
-  <nav class="nav" id="nav"><a href="#start">Start here</a><a href="#foundations">Foundations</a><a href="#fields">Explore fields</a><a href="#free-learning">Free learning</a><a href="#paid-learning">Paid courses</a><a href="#about">About</a></nav>
+  <nav class="nav" id="nav"><a href="#start">Start here</a><a href="#foundations">Foundations</a><a href="#fields">Explore fields</a><a href="#free-learning">Free learning</a><a href="#video-lessons">Video lessons</a><a href="#frameworks">Frameworks</a><a href="#paid-learning">Paid courses</a><a href="#about">About</a></nav>
   <a class="nav-cta" href="#foundations">Start learning ↗</a>
   <button class="menu" id="menu" aria-label="Open menu">☰</button>
 </header>
@@ -112,6 +126,23 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
  </div>
  <p class="free-note">Course availability and free access can change. Some providers require a free account. Always check the provider's current terms before enrolling. Only practise security testing on systems you own or have explicit permission to test.</p>
 </section>
+
+<section class="section wrap extra-section" id="video-lessons">
+ <div class="section-head"><div><div class="kicker">Learn beyond the courses</div><h2>Extra lessons & video tutorials.</h2></div><p class="section-sub">Use these videos to strengthen important IT skills alongside your main cybersecurity course. You do not need to learn everything at once.</p></div>
+ <div class="video-grid">
+  <article class="video-card"><span class="pill">YouTube · Beginner</span><h3>Introduction to Linux — Full Course</h3><p>A beginner-friendly introduction to Linux, including its basics, desktop environment, command line, files, processes and networking. Useful because Linux appears in many cybersecurity learning paths.</p><a href="https://www.youtube.com/watch?v=sWbUDq4S6Y8" target="_blank" rel="noopener">Watch free Linux course ↗</a></article>
+  <article class="video-card"><span class="pill">YouTube · Beginner</span><h3>Linux Operating System — Crash Course</h3><p>A shorter route into Linux, covering installation, the terminal, files and directories, system information and basic networking. The lesson also introduces using Linux in a virtual machine.</p><a href="https://www.youtube.com/watch?v=ROjZy1WbCIA" target="_blank" rel="noopener">Watch Linux crash course ↗</a></article>
+ </div>
+ <p class="free-note">Tip: Start with one video and practise the basics as you go. You can return to longer or more advanced lessons when a course requires them.</p>
+</section>
+<section class="section wrap" id="frameworks">
+ <div class="section-head"><div><div class="kicker">Guides used across the industry</div><h2>Frameworks & trusted references.</h2></div><p class="section-sub">These are not beginner courses. They are free reference materials that help explain how organisations think about and manage cybersecurity.</p></div>
+ <div class="framework-grid">
+  <article class="framework-card"><span class="pill">Free · Reference guide</span><h3>NIST Cybersecurity Framework (CSF) 2.0</h3><p>A widely used framework that helps organisations understand, assess, prioritise and communicate cybersecurity risk. Start with the overview after learning the basics; you do not need to memorise the framework.</p><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener">Explore NIST CSF 2.0 ↗</a></article>
+  <article class="framework-card"><span class="pill">Free · Beginner-friendly guidance</span><h3>CISA Secure Our World</h3><p>Practical guidance on everyday security habits such as strong passwords, multifactor authentication, software updates and recognising phishing.</p><a href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener">Explore CISA guidance ↗</a></article>
+ </div>
+</section>
+
 <section class="section learn-section" id="learn">
  <div class="wrap">
   <div class="section-head"><div><div class="kicker" id="free-learning">Free learning library</div><h2>Start learning without paying.</h2></div><p class="section-sub">Explore free courses, videos and hands-on practice. Some platforms also offer paid upgrades, so check the label and provider details before enrolling.</p></div>
@@ -145,24 +176,24 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
 <footer><div class="wrap foot"><div class="brand"><span class="brand-mark">⌁</span><span>CyberHub <small>BY SUCCESS</small></span></div><p>Learn with curiosity. Practise responsibly. Help make the internet safer.</p><div class="foot-links"><a href="#start">Back to top ↑</a><a href="https://successchidiebere.substack.com/subscribe" target="_blank" rel="noopener">Digital Life with Success</a></div></div></footer>
 <script>
 const data=[
-{n:"IBM SkillsBuild",c:"Course",cost:"Free",e:"🎓",col:"#e5efff",d:"Explore free digital skills and cybersecurity learning paths. Check individual activities for credential requirements.",u:"https://skillsbuild.org/"},
-{n:"Cisco Introduction to Cybersecurity",c:"Course",cost:"Free",e:"🌐",col:"#dceef5",d:"Beginner course covering cybersecurity basics, common threats, personal protection and career options. About 6 hours.",u:"https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US"},
-{n:"Cisco Networking Basics",c:"Course",cost:"Free",e:"📡",col:"#dceef5",d:"Learn how networks, devices, media and protocols work. A useful foundation for many cybersecurity paths. About 22 hours.",u:"https://www.netacad.com/courses/networking-basics?courseLang=en-US"},
-{n:"Cisco Cyber Threat Management",c:"Course",cost:"Free",e:"🛡️",col:"#e3f3d6",d:"Explore governance, vulnerability assessment, threat intelligence, risk management and incident response. About 16 hours.",u:"https://www.netacad.com/courses/cyber-threat-management?courseLang=en-US"},
-{n:"Cisco Ethical Hacker",c:"Course",cost:"Free",e:"🧪",col:"#ffe2dc",d:"An intermediate course introducing offensive security and how ethical hackers identify vulnerabilities. About 70 hours.",u:"https://www.netacad.com/courses/ethical-hacker?courseLang=en-US"},
-{n:"Fortinet Training Institute",c:"Course",cost:"Free training",e:"🛡️",col:"#e3f3d6",d:"Explore free self-paced cybersecurity training. Fortinet certification exams may have separate fees.",u:"https://training.fortinet.com/"},
-
-{n:"PortSwigger Web Security Academy",c:"Hands-on lab",e:"🧪",col:"#ffe2dc",d:"Free web security learning materials and interactive labs for practising safely.",u:"https://portswigger.net/web-security"},
-{n:"OverTheWire: Bandit",c:"Hands-on lab",e:"⌨️",col:"#e9e1fb",d:"A beginner-friendly wargame for learning Linux command-line basics.",u:"https://overthewire.org/wargames/bandit/"},
-{n:"picoCTF",c:"Hands-on lab",e:"🏁",col:"#fff0d1",d:"Free cybersecurity challenges that introduce practical concepts through puzzles.",u:"https://picoctf.org/"},
-{n:"TryHackMe",c:"Hands-on lab",e:"🧩",col:"#dceef5",d:"Guided, hands-on cybersecurity rooms and learning paths. Free and paid content are available.",u:"https://tryhackme.com/"},
-{n:"Professor Messer",c:"YouTube",e:"▶️",col:"#ffe2dc",d:"Free video lessons covering IT and security certification topics. Exam fees are separate.",u:"https://www.youtube.com/@professormesser"},
-{n:"John Hammond",c:"YouTube",e:"🎥",col:"#e3f3d6",d:"Practical cybersecurity videos, malware analysis, CTFs and security research.",u:"https://www.youtube.com/@JohnHammond010"},
-{n:"NetworkChuck",c:"YouTube",e:"📡",col:"#e9e1fb",d:"Approachable videos on networking, Linux, cloud and cybersecurity fundamentals.",u:"https://www.youtube.com/@NetworkChuck"},
-{n:"Have I Been Pwned",c:"Tool",e:"🔐",col:"#dceef5",d:"Check whether an email address appears in known data breaches. Use only an address you control.",u:"https://haveibeenpwned.com/"},
+{n:"IBM SkillsBuild — Exploring Cybersecurity",c:"Course",cost:"Beginner · Free",stage:"Start here: beginner courses",level:"Beginner",e:"🎓",col:"#e5efff",d:"A short introductory course explaining what cybersecurity is, its core principles and how it helps protect people and organisations. A good first step if you are completely new.",u:"https://skillsbuild.org/learning-catalog?topic=security"},
+{n:"Cisco Introduction to Cybersecurity",c:"Course",cost:"Beginner · Free",stage:"Start here: beginner courses",level:"Beginner",e:"🌐",col:"#dceef5",d:"Learn cybersecurity basics, common threats, vulnerabilities, personal protection and possible career paths. Designed as an introduction; approximately 6 hours.",u:"https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US"},
+{n:"Cisco Networking Basics",c:"Course",cost:"Beginner · Free",stage:"Build your IT foundations",level:"Beginner",e:"📡",col:"#dceef5",d:"Understand how devices connect and communicate, and learn about networks, IP addresses, protocols and network devices. A useful foundation before many specialist courses.",u:"https://www.netacad.com/courses/networking-basics?courseLang=en-US"},
+{n:"Fortinet Training Institute",c:"Course",cost:"Free training",stage:"Build your IT foundations",level:"Beginner to intermediate",e:"🛡️",col:"#e3f3d6",d:"Explore self-paced cybersecurity training, including introductory security topics. Check each course level and note that certification exams may have separate fees.",u:"https://training.fortinet.com/"},
+{n:"IBM SkillsBuild — Cybersecurity Fundamentals",c:"Course",cost:"Free · Next step",stage:"Continue after the basics",level:"Foundational to intermediate",e:"🎓",col:"#e5efff",d:"Go deeper into cyberattackers, social engineering, common attacks, defensive strategies and cybersecurity careers. Better after an introductory course.",u:"https://skillsbuild.org/learning-catalog?topic=security"},
+{n:"Cisco Cyber Threat Management",c:"Course",cost:"Free · Next step",stage:"Continue after the basics",level:"Intermediate",e:"🛡️",col:"#e3f3d6",d:"Explore governance, vulnerability assessment, threat intelligence, risk management and incident response. Take it after introductory cybersecurity and networking.",u:"https://www.netacad.com/courses/cyber-threat-management?courseLang=en-US"},
+{n:"Cisco Ethical Hacker",c:"Course",cost:"Free · Next step",stage:"Continue after the basics",level:"Intermediate",e:"🧪",col:"#ffe2dc",d:"An approximately 70-hour course introducing ethical hacking and offensive security. Best after networking, Linux and cybersecurity foundations.",u:"https://www.netacad.com/courses/ethical-hacker?courseLang=en-US"},
+{n:"PortSwigger Web Security Academy",c:"Hands-on lab",cost:"Free labs",stage:"Practise what you learn",level:"Beginner to advanced",e:"🧪",col:"#ffe2dc",d:"Free web security lessons and interactive labs. Start with the beginner topics and practise only in the authorised learning environment.",u:"https://portswigger.net/web-security"},
+{n:"OverTheWire: Bandit",c:"Hands-on lab",cost:"Free practice",stage:"Practise what you learn",level:"Beginner",e:"⌨️",col:"#e9e1fb",d:"A beginner-friendly wargame that teaches Linux command-line skills through small challenges.",u:"https://overthewire.org/wargames/bandit/"},
+{n:"picoCTF",c:"Hands-on lab",cost:"Free practice",stage:"Practise what you learn",level:"Beginner to advanced",e:"🏁",col:"#fff0d1",d:"Cybersecurity puzzles and challenges that help you practise concepts such as cryptography, forensics and web security.",u:"https://picoctf.org/"},
+{n:"TryHackMe",c:"Hands-on lab",cost:"Free and paid",stage:"Practise what you learn",level:"Beginner to advanced",e:"🧩",col:"#dceef5",d:"Guided, hands-on cybersecurity rooms and learning paths. Some content is free; other rooms require a subscription.",u:"https://tryhackme.com/"},
+{n:"Professor Messer",c:"YouTube",cost:"Free videos",stage:"Video lessons",level:"Beginner to certification study",e:"▶️",col:"#ffe2dc",d:"Clear video lessons covering IT fundamentals and security certification topics. Useful for reinforcing concepts as you study.",u:"https://www.youtube.com/@professormesser"},
+{n:"John Hammond",c:"YouTube",cost:"Free videos",stage:"Video lessons",level:"Develop your skills",e:"🎥",col:"#e3f3d6",d:"Practical cybersecurity videos, CTF walkthroughs, malware analysis and security research. Choose beginner-friendly videos first.",u:"https://www.youtube.com/@JohnHammond010"},
+{n:"NetworkChuck",c:"YouTube",cost:"Free videos",stage:"Video lessons",level:"Beginner-friendly",e:"📡",col:"#e9e1fb",d:"Approachable videos on networking, Linux, cloud and cybersecurity fundamentals. Use it to explore topics alongside a structured course.",u:"https://www.youtube.com/@NetworkChuck"},
+{n:"Have I Been Pwned",c:"Tool",cost:"Free resource",stage:"Useful security resources",level:"All learners",e:"🔐",col:"#dceef5",d:"Learn how to check whether an email address you control appears in known data breaches. This is a useful security-awareness resource, not a cybersecurity course.",u:"https://haveibeenpwned.com/"}
 ];
 const grid=document.getElementById('resources'),search=document.getElementById('search');let filter='All';
-function render(){const q=search.value.toLowerCase();const items=data.filter(x=>(filter==='All'||x.c===filter)&&(x.n+' '+x.c+' '+x.d).toLowerCase().includes(q));grid.innerHTML=items.map(x=>`<article class="resource"><div class="resource-top"><div class="resource-icon" style="background:${x.col}">${x.e}</div><span class="pill">${x.cost||x.c}</span></div><h3>${x.n}</h3><p>${x.d}</p><div class="resource-foot"><span>Explore resource</span><a href="${x.u}" target="_blank" rel="noopener">Open ↗</a></div></article>`).join('')||'<p>No resources match that search. Try another word.</p>'}
+function render(){const q=search.value.toLowerCase();const items=data.filter(x=>(filter==='All'||x.c===filter)&&(x.n+' '+x.c+' '+x.d+' '+x.stage+' '+x.level).toLowerCase().includes(q));const stages=[...new Set(items.map(x=>x.stage))];grid.innerHTML=stages.map(stage=>{const group=items.filter(x=>x.stage===stage);return '<div class="resource-group"><h3>'+stage+'</h3><p>'+({ "Start here: beginner courses":"Begin with one of these introductory courses if you are new to cybersecurity.", "Build your IT foundations":"Build the computer and networking knowledge that makes later security topics easier.", "Continue after the basics":"Move to these courses after completing an introduction and building basic IT knowledge.", "Practise what you learn":"Use guided, legal practice environments to apply what you have learned.", "Video lessons":"Use these channels to reinforce concepts and explore topics at your own pace.", "Useful security resources":"Helpful references and learning tools. These are not substitutes for structured courses."}[stage]||"Explore these learning resources.")+'</p><div class="resource-grid">'+group.map(x=>'<article class="resource"><div class="resource-top"><div class="resource-icon" style="background:'+x.col+'">'+x.e+'</div><span class="pill">'+x.cost+'</span></div><h3>'+x.n+'</h3><div class="resource-meta">'+x.level+'</div><p>'+x.d+'</p><div class="resource-foot"><span>Explore resource</span><a href="'+x.u+'" target="_blank" rel="noopener">Open ↗</a></div></article>').join('')+'</div></div>'}).join('')||'<p>No resources match that search. Try another word.</p>'}
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render()});
 search.addEventListener('input',render);
 document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>{filter=a.dataset.jump;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x.dataset.filter===filter));render()}));
