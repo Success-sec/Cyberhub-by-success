@@ -100,8 +100,35 @@ footer{padding:30px 0 38px;border-top:1px solid var(--line);margin-top:60px}.foo
 /* One consistent typeface throughout CyberHub */
 html,body,button,input,select,textarea{font-family:"DM Sans",sans-serif!important}
 body *{font-family:inherit}
-/* Keep typography consistent in the Beginner Project and How to Study screens */
-#projects .field-card, #projects .field-card *, #screen-study-tips .field-card, #screen-study-tips .field-card *{font-family:"DM Sans",sans-serif!important;font-style:normal}
+/* Match the Beginner Project and How to Study text to CyberHub's regular body typography */
+#projects .field-card, #screen-study-tips .field-card,
+#projects .field-card p, #projects .field-card li,
+#screen-study-tips .field-card p, #screen-study-tips .field-card li{
+  font-family:"DM Sans",sans-serif!important;
+  font-size:12px;
+  font-style:normal;
+  font-weight:400;
+  line-height:1.7;
+  color:var(--muted);
+}
+#projects .field-card h3, #screen-study-tips .field-card h3{
+  font-family:"DM Sans",sans-serif!important;
+  font-size:16px;
+  font-weight:700;
+  line-height:1.35;
+  color:var(--ink);
+}
+#projects .field-card h4, #screen-study-tips .field-card h4{
+  font-family:"DM Sans",sans-serif!important;
+  font-size:13px;
+  font-weight:700;
+  line-height:1.4;
+  color:var(--ink);
+}
+#projects .field-card strong, #screen-study-tips .field-card strong,
+#projects .field-card a, #screen-study-tips .field-card a{
+  font-family:"DM Sans",sans-serif!important;
+}
 
 </style>
 </head>
