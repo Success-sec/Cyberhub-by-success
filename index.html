@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#102c2a">
+<meta name="theme-color" content="#142e2b">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="apple-touch-icon" href="/icon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
 <meta name="description" content="A beginner-friendly cybersecurity learning hub. Build your foundations, explore cybersecurity fields, and find free and paid courses, certifications and hands-on practice.">
 <title>CyberHub by Success, Your Cybersecurity Learning Guide</title>
 <style>
@@ -390,5 +393,12 @@ render();
   <div class="privacy-note">You'll subscribe on Substack. CyberHub doesn't collect or store your email address.</div>
  </div>
 </div>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+  });
+}
+</script>
 </body>
 </html>
