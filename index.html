@@ -485,9 +485,9 @@ document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',(
    ['forensics','Investigating digital evidence and carefully reconstructing events.']
   ]}
  ];
- let current=0,selected=null,scores={};
+ let current=0,selected=null,scores={},answers=[];
  function renderQuestion(){
-  const item=questions[current];selected=null;
+  const item=questions[current];selected=answers[current]??null;
   panel.innerHTML='';
   const top=document.createElement('div');top.className='path-question-top';
   top.innerHTML='<span>QUESTION '+(current+1)+' OF 10</span><span>'+Math.round(current/10*100)+'% complete</span>';
@@ -503,7 +503,7 @@ document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',(
   const actions=document.createElement('div');actions.className='path-actions';
   const back=document.createElement('button');back.type='button';back.className='path-back';back.textContent='← Back';back.disabled=current===0;
   back.addEventListener('click',()=>{if(current>0){current--;renderQuestion();}});
-  const next=document.createElement('button');next.type='button';next.className='path-next';next.textContent=current===9?'Discover my path →':'Next question →';next.disabled=true;
+  const next=document.createElement('button');next.type='button';next.className='path-next';next.textContent=current===9?'Discover my path →':'Next question →';next.disabled=selected===null;
   next.addEventListener('click',()=>{
    if(selected===null)return;
    const key=item.a[selected][0];scores[key]=(scores[key]||0)+1;
@@ -529,7 +529,7 @@ document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',(
   const browse=document.createElement('a');browse.className='path-next';browse.href='#screen-fields';browse.dataset.screenTarget='fields';browse.textContent='Explore the fields →';
   actions.append(again,browse);panel.append(heading,cards,note,actions);
  }
- function reset(){current=0;selected=null;scores={};renderQuestion();}
+ function reset(){current=0;selected=null;scores={};answers=[];renderQuestion();}
  start.addEventListener('click',()=>{start.style.display='none';renderQuestion();});
 })();
 function showScreen(name,push=true){const aliases={start:"home",learn:"courses","free-learning":"courses"};name=aliases[name]||name;document.body.dataset.currentScreen=name;const target=document.querySelector('.app-screen[data-screen="'+name+'"]');if(!target)return;document.querySelectorAll('.app-screen').forEach(x=>x.classList.toggle("active",x===target));document.querySelectorAll(".app-tabs a").forEach(a=>a.classList.toggle("active",a.dataset.screenTarget===name));const back=document.getElementById("appBack");if(back)back.style.visibility=name==="home"?"hidden":"visible";if(push&&location.hash!=="#screen-"+name)history.pushState({screen:name},"","#screen-"+name);window.scrollTo({top:0,behavior:"smooth"});}
